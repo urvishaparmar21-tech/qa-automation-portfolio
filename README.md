@@ -1,6 +1,3 @@
-# qa-automation-portfolio
-QA Automation and Software Testing Portfolio
-
 # Urvishaben Parmar - QA Automation Portfolio
 
 ## About Me
