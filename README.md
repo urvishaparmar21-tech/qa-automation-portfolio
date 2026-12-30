@@ -2,9 +2,11 @@
 
 ## About Me
 
-I am a Bachelor of Computer Applications graduate with a Diploma in Information Technology. I have developed practical skills in software testing and automation through hands-on projects using Selenium, Java, Postman, Rest Assured, TestNG, Cucumber, Maven, Docker, and GitHub.
+I am an M.Sc. Software Engineering student at Hochschule Heilbronn, Germany, with a Bachelor's degree in Computer Applications (BCA) and a Diploma in Information Technology.
 
-My goal is to build a strong career in Software Engineering and Quality Assurance while continuously improving my technical expertise.
+I have developed practical skills in Software Testing and QA Automation through an intensive 8-month QA Automation Mentorship and hands-on projects using Selenium WebDriver, Java, Postman, REST Assured, TestNG, JUnit, Cucumber, Maven, and GitHub. I also have experience working with tools such as Jira and Jenkins, along with GitHub Actions for CI/CD workflows.
+
+My goal is to build a strong career in Software Engineering and Quality Assurance, while continuously improving my technical expertise, developing reliable test automation solutions, and learning new technologies.
 
 ---
 
